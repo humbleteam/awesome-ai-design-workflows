@@ -60,6 +60,7 @@ Maintained by us, the maintainers of this list, and MIT licensed:
 - [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) - Chrome DevTools exposed to an agent: load a page, inspect the rendered layout, record a performance trace.
 - [playwright-mcp](https://github.com/microsoft/playwright-mcp) - Browser control over MCP driven by the accessibility tree rather than screenshots, which also makes it a keyboard-path checker.
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) - The reference server collection, useful for seeing how a tool surface should be described to a model.
+- [Linger](https://withlinger.com/docs/mcp/) - A local MCP server for macOS that lets design agents search a library of visual references, sources, tags, and notes.
 
 ## Design to code
 
