@@ -87,6 +87,7 @@ Maintained by us, the maintainers of this list, and MIT licensed:
 - [Framer](https://www.framer.com/) - Site builder with generation features where the output is a publishable site.
 - [Relume](https://www.relume.ai/) - Section library and generator for Webflow-shaped marketing pages.
 - [Penpot](https://penpot.app/) - Open-source design tool with an open file format and plugin API, which is what makes it scriptable by an agent.
+- [Kite](https://kite.new/) - Collaborative design canvas where agents connect over MCP and draw editable frames, text, components, and auto layout into the file the team edits live, with frames exportable as HTML, React, or Tailwind.
 
 ## Design systems and tokens
 
