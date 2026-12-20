@@ -60,6 +60,7 @@ Maintained by us, the maintainers of this list, and MIT licensed:
 - [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) - Chrome DevTools exposed to an agent: load a page, inspect the rendered layout, record a performance trace.
 - [playwright-mcp](https://github.com/microsoft/playwright-mcp) - Browser control over MCP driven by the accessibility tree rather than screenshots, which also makes it a keyboard-path checker.
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) - The reference server collection, useful for seeing how a tool surface should be described to a model.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Design to code
 
