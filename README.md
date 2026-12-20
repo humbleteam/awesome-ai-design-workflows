@@ -143,6 +143,8 @@ Every item here is scriptable, which means it can be a gate rather than a good i
 - [Apple HIG: machine learning](https://developer.apple.com/design/human-interface-guidelines/machine-learning) - Platform guidance on mistakes, corrections, and how much confidence to show a user.
 - [NN/g on AI](https://www.nngroup.com/topic/ai/) - Nielsen Norman Group's research-backed articles on AI usability, and a useful counterweight to vendor claims.
 
+- [Branded AI image workflow (Chinese)](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-business-guide.mdx) - Worked UX pattern for a single creation task, with reference input, a small trial, download, and human acceptance before print.
+
 ## Papers and datasets
 
 Read these before asserting what a model can do with a screen.
