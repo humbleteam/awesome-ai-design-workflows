@@ -69,6 +69,7 @@ Maintained by us, the maintainers of this list, and MIT licensed:
 - [Lovable](https://lovable.dev/) - Prompt to a deployed full-stack app, aimed at non-engineers who need something running.
 - [Bolt](https://bolt.new/) - In-browser prompt-to-app with the dev environment and preview attached.
 - [Onlook](https://github.com/onlook-dev/onlook) - Open-source visual editor that writes changes back into React source.
+- [Silt](https://silt.app/) - Mac app for editing a running React project with coding agents and reviewing changes in a draft pull request with before and after screenshots.
 - [Visual Copilot](https://www.builder.io/blog/figma-to-code-visual-copilot) - Figma frame to component code, with mapping onto your own components.
 - [Locofy](https://www.locofy.ai/) - Figma to front-end code with tagging of layers into components and states.
 - [Anima](https://www.animaapp.com/) - Design file to React, Vue, or HTML, plus a code-back-to-design direction.
